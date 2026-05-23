@@ -1,7 +1,59 @@
-node_modules
-.expo
-coverage
+# Dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+artifacts/
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Generated native folders
+/ios
+/android
+
+# Metro
+.metro-health-check*
+
+# Test output
+coverage/
+test-results/
+playwright-report/
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.production.example
+
+# Logs
+logs/
 *.log
-android
-ios
-coverage
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Caches
+.eslintcache
+.turbo/
+.cache/
+
+# TypeScript
+*.tsbuildinfo
+
+# Secrets/certificates
+*.pem
+
+# OS/editor files
+.DS_Store
+Thumbs.db

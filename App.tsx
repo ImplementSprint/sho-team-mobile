@@ -1,1 +1,1 @@
-export { default } from './src/bootstrap/App';
+export { default } from './src/App';
